@@ -4,25 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "613c71bdc01199f4",
+        "id": "d5dcc9d14e8625e3",
         "type": "tabs",
         "children": [
           {
-            "id": "ec98e3b70c19c1b7",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Programming/C/Стандартная библиотека/stdio.h/puts, gets. Ввод-вывод отдельных строк.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "puts, gets. Ввод-вывод отдельных строк"
-            }
-          },
-          {
-            "id": "594cd3b2b260a21c",
+            "id": "65c207b292e35a62",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -36,63 +22,21 @@
             }
           },
           {
-            "id": "f4c43aee610828ef",
+            "id": "f9bd3075dfb5860e",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Programming/C/Типы данных/Структуры/Описание, объявление и инициализация структур и указателей на структуры.md",
+                "file": "Programming/C/Типы данных/Структуры/Элемент с типом гибкого массива (C99).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Описание, объявление и инициализация структур и указателей на структуры"
-            }
-          },
-          {
-            "id": "1f3920a5cd6816d1",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Programming/C/Типы данных/Структуры/Структуры.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Структуры"
-            }
-          },
-          {
-            "id": "4338aaf5ea9278fd",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Programming/C/Типы данных/Структуры/Структуры.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Структуры"
-            }
-          },
-          {
-            "id": "5feb3fe82b5e8de1",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Programming/C/Типы данных/Структуры/Структуры.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Структуры"
+              "title": "Элемент с типом гибкого массива (C99)"
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -126,7 +70,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "switch",
+                "query": "назначенные",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -237,14 +181,21 @@
       "command-palette:Открыть палитру команд": false
     }
   },
-  "active": "5feb3fe82b5e8de1",
+  "active": "f9bd3075dfb5860e",
   "lastOpenFiles": [
     "Programming/C/Типы данных/Структуры/Доступ к полям (элементам) структуры.md",
+    "Programming/C/Типы данных/Встроенные (базовые) типы данных/Литералы (константы) разных типов.md",
+    "Programming/C/Типы данных/Структуры/Элемент с типом гибкого массива (C99).md",
+    "Programming/C/Типы данных/Структуры/Структуры.md",
+    "Programming/C/Типы данных/Массивы.md",
+    "Programming/C/Типы данных/Управление памятью и классы хранения/Продолжительность хранения.md",
+    "Programming/C/Типы данных/Структуры/Структуры и функции.md",
+    "Programming/C/Типы данных/Структуры/Структуры в составе других элементов.md",
+    "Programming/C/Типы данных/Структуры/Символьные массивы внутри структур.md",
+    "Programming/C/Типы данных/Структуры/Структуры и составные литералы (C99).md",
+    "Programming/C/Типы данных/Структуры/Размер структуры, выравнивание.md",
     "Programming/C/Типы данных/Структуры/Описание, объявление и инициализация структур и указателей на структуры.md",
     "Programming/C/Типы данных/Структуры/Применение структур для описания битовых полей.md",
-    "Programming/C/Типы данных/Структуры/Размер структуры, выравнивание.md",
-    "Programming/C/Типы данных/Структуры/Структуры.md",
-    "Programming/C/Типы данных/Структуры/Структуры в составе других элементов.md",
     "Programming/C/Операции/Операции с адресами и указателями.md",
     "Programming/C/Типы данных/Использование указателей/Адреса и указатели.md",
     "Programming/C/Типы данных/Встроенные (базовые) типы данных/Встроенные типы данных.md",
@@ -258,14 +209,7 @@
     "Programming/C/Типы данных/Управление памятью и классы хранения/Классы хранения/Статический с областью видимости в пределах блока.md",
     "Programming/C/Типы данных/Управление памятью и классы хранения/Классы хранения/Спецификаторы классов хранения.md",
     "pasted_sources/Pasted image 20261126215450.png",
-    "Programming/C/Типы данных/Массивы.md",
     "Programming/C/Стандартная библиотека/stdio.h/puts, gets. Ввод-вывод отдельных строк.md",
-    "Programming/C/Типы данных/Перечислимый тип/Перечислимый тип.md",
-    "Programming/C/Типы данных/Перечислимый тип/Введение констант с помощью перечислимого типа.md",
-    "Programming/C/Операции/Арифметические операции.md",
-    "Programming/C/Операции/Операции и выражения.md",
-    "Programming/C/Типы данных/Встроенные (базовые) типы данных/Литералы (константы) разных типов.md",
-    "Programming/C/Типы данных/Встроенные (базовые) типы данных/Целые числа.md",
     "Programming/C/Контроль хода программы и иные операторы/Без названия.base",
     "pasted_sources/Pasted image 20261021223840.png",
     "pasted_sources/Pasted image 20261016202640.png",
