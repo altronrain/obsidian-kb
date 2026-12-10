@@ -8,105 +8,35 @@
         "type": "tabs",
         "children": [
           {
-            "id": "65c207b292e35a62",
+            "id": "fc1129175d0c188b",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Programming/C/Типы данных/Структуры/Структуры.md",
+                "file": "Programming/C/Типы данных/Объявление собственных имен типов (typedef).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Структуры"
+              "title": "Объявление собственных имен типов (typedef)"
             }
           },
           {
-            "id": "328ae98cfa71a4af",
+            "id": "9ff46956283ad634",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Programming/C/Типы данных/Массивы.md",
+                "file": "Programming/C/Типы данных/Структуры/Структуры и функции.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Массивы"
-            }
-          },
-          {
-            "id": "aa589787bfefcabf",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Programming/C/Типы данных/Объединения/Объединения (union).md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Объединения (union)"
-            }
-          },
-          {
-            "id": "42721672c929be91",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Programming/C/Типы данных/Объединения/Объединения (union).md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Объединения (union)"
-            }
-          },
-          {
-            "id": "c1a4e971d461e821",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Programming/C/Типы данных/Объединения/Объединения (union).md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Объединения (union)"
-            }
-          },
-          {
-            "id": "5f608bcfb6d014d8",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Programming/C/Типы данных/Объединения/Объединения (union).md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Объединения (union)"
-            }
-          },
-          {
-            "id": "b3151ea7135f63c3",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Programming/C/Типы данных/Структуры/Описание, объявление и инициализация структур и указателей на структуры.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Описание, объявление и инициализация структур и указателей на структуры"
+              "title": "Структуры и функции"
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -140,7 +70,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "sizeof",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -251,35 +181,35 @@
       "command-palette:Открыть палитру команд": false
     }
   },
-  "active": "b3151ea7135f63c3",
+  "active": "9ff46956283ad634",
   "lastOpenFiles": [
-    "Programming/C/Типы данных/Структуры/Символьные массивы внутри структур.md",
-    "Programming/C/Типы данных/Объединения/Описание, объявление и инициализация объединений.md",
-    "Programming/C/Типы данных/Объединения/Объединения (union).md",
-    "Programming/C/Типы данных/Структуры/Описание, объявление и инициализация структур и указателей на структуры.md",
-    "Programming/C/Типы данных/Структуры/Доступ к полям (элементам) структуры.md",
-    "Programming/C/Типы данных/Структуры/Анонимные структуры (C11).md",
-    "Programming/C/Типы данных/Строки и строковые литералы/Обработка строковых литералов.md",
-    "Programming/C/Типы данных/Перечислимый тип/Введение констант с помощью перечислимого типа.md",
-    "Programming/C/Типы данных/Перечислимый тип/Перечислимый тип.md",
-    "Programming/C/Типы данных/Перечислимый тип/Перечислимый тип и оператор выбора.md",
-    "Programming/C/Типы данных/Объединения/Использование объединений.md",
-    "Programming/C/Типы данных/Объединения/Анонимные объединения (C11).md",
-    "Programming/C/Типы данных/Структуры/Структуры и функции.md",
-    "Programming/C/Типы данных/Структуры/Элемент с типом гибкого массива (C99).md",
     "Programming/C/Типы данных/Структуры/Структуры.md",
-    "Programming/Pascal/Типы данных/Пользовательские типы данных/Пользовательские типы.md",
-    "Programming/C/Типы данных/Структуры/Структуры в составе других элементов.md",
-    "Programming/C/Аргументы командной строки.md",
-    "Programming/NASM/Адресация. Прямая и косвенная.md",
-    "Programming/C/Типы данных/Объединения",
+    "Programming/C/Функции.md",
+    "pasted_sources/Pasted image 20261210222702.png",
+    "Programming/C/Побочный эффект и точки следования.md",
+    "Programming/C/Операции/Инкремент и декремент.md",
+    "Programming/C/Контроль хода программы и иные операторы/Циклы.md",
+    "Programming/C/Типы данных/Преобразование типов.md",
+    "Programming/C/Типы данных/Использование указателей/Адреса и указатели.md",
+    "Programming/C/Типы данных/Использование указателей/Передача по значению. Организация выходных параметров функций.md",
+    "Programming/C/Типы данных/Объявление собственных имен типов (typedef).md",
+    "Programming/C/Типы данных/Модификаторы объявлений и их применение.md",
+    "Programming/C/Типы данных/Управление памятью и классы хранения/Классы хранения/Спецификаторы классов хранения.md",
     "Programming/C/Типы данных/Массивы.md",
+    "Programming/C/Типы данных/Определение размеров типов и величин.md",
+    "Programming/C/Типы данных/Структуры/Описание, объявление и инициализация структур и указателей на структуры.md",
+    "Programming/C/Типы данных/Управление памятью и классы хранения/Продолжительность хранения.md",
+    "Programming/C/Типы данных/Управление памятью и классы хранения/Управление памятью. Динамическая память.md",
+    "Programming/C/Переменные и их описание.md",
+    "Programming/C/Типы данных/Управление памятью и классы хранения/Классы хранения/Классы хранения переменных.md",
+    "Programming/C/Типы данных/Управление памятью и классы хранения/Классы хранения/Классы хранения функций.md",
     "Programming/C/Типы данных/Квалификаторы типов/Список квалификаторов типов.md",
-    "Programming/C/Типы данных/Квалификаторы типов/Без названия.md",
-    "Programming/C/Типы данных/Квалификаторы типов/Квалификатор const.md",
-    "Programming/C/Типы данных/Квалификаторы типов/Квалификатор restrict.md",
-    "Programming/C/Типы данных/Квалификаторы типов/Квалификатор volatile.md",
-    "Programming/C/Типы данных/Управление памятью и классы хранения/Область видимости.md",
+    "Programming/C/Синтаксические собенности языка.md",
+    "Programming/C/Типы данных/Перечислимый тип/Перечислимый тип и оператор выбора.md",
+    "Programming/C/Типы данных/Перечислимый тип/Перечислимый тип.md",
+    "Programming/C/Типы данных/Перечислимый тип/Введение констант с помощью перечислимого типа.md",
+    "Programming/C/Типы данных/Структуры/Символьные массивы внутри структур.md",
+    "Programming/C/Типы данных/Объединения",
     "pasted_sources/Pasted image 20261126215450.png",
     "Programming/C/Контроль хода программы и иные операторы/Без названия.base",
     "pasted_sources/Pasted image 20261021223840.png",
@@ -292,7 +222,6 @@
     "pasted_sources/Pasted image 20260614195723.png",
     "pasted_sources/Pasted image 20260614193840.png",
     "pasted_sources/Pasted image 20260614193340.png",
-    "pasted_sources/Pasted image 20260612222859.png",
     "Unix и Linux/Устройство и архитектура Unix и Linux/Подсистема управления процессами",
     "Unix и Linux/Устройство и архитектура Unix и Linux/Файловая система",
     "Programming/C/Типы данных/Управление памятью и классы хранения/Классы хранения",
